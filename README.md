@@ -1,1 +1,6 @@
-"# Semana15" 
+¿Qué salió diferente a como lo planearon?
+Durante el desarrollo del proyecto, varios aspectos no se dieron exactamente como los había planificado inicialmente. El tiempo real de implementación fue mayor al estimado, especialmente en las áreas de diseño de niveles y pulido de mecánicas, lo que obligó a reorganizar prioridades. También surgieron problemas técnicos inesperados, como errores de build, ajustes en Player Settings y detalles visuales que requirieron más iteraciones de lo previsto. Además, la integración del modelo de negocio Freemium y la lógica de persistencia demandaron más pruebas y refinamiento para que funcionara de manera estable. En general, aprendí que en desarrollo real casi nada sale exactamente igual al plan inicial, y la flexibilidad es clave.
+
+¿Qué característica “mataron” (eliminaron) para poder llegar a la fecha de lanzamiento?
+Tuve que descartar una característica que inicialmente era parte importante del concepto original
+Esta funcionalidad fue eliminada porque requería más tiempo de diseño, pruebas y optimización del que el calendario permitía. Aunque hubiese aportado más profundidad al juego, prioricé entregar un producto funcional, estable y pulido dentro del plazo de lanzamiento. Esta decisión me enseñó la importancia de saber recortar, simplificar y enfocarse en lo esencial para cumplir con los objetivos del proyecto.
